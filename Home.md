@@ -27,7 +27,7 @@ To reduce the number of unnecessary uploads, each developer should create a dev 
 [Front End Checklist](https://frontendchecklist.io)
 Generate report after every major release.
 
-##Deploy To Production
+## Deploy To Production
 Triggered by any changes to master branch.
 
 To reduce the number of unnecessary uploads, only product owners/managers/not scrubs should approve pull requests from the test branch to the master branch. Only once the pull requests are approved will they be pushed to the live website.
