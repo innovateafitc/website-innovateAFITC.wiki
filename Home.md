@@ -34,6 +34,11 @@ Triggered by any changes to master branch.
 
 To reduce the number of unnecessary uploads, only product owners/managers/not scrubs should approve pull requests from the test branch to the master branch. Only once the pull requests are approved will they be pushed to the live website.
 
+### Measure & Validate
+After each new release, run website grader and track progress.
+
+[13 free website and marketing grader tools](https://blog.bannersnack.com/13-free-website-and-marketing-grader-tools/)
+
 ### Hosting
 **AWS S3 Buckets**
 
